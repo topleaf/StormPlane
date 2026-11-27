@@ -14,7 +14,7 @@ import com.hurteng.stormplane.constant.ConstantUtil;
 import com.hurteng.stormplane.constant.DebugConstant;
 import com.hurteng.stormplane.constant.GameConstant;
 import com.hurteng.stormplane.factory.GameObjectFactory;
-import com.hurteng.stormplane.myplane.R;
+import com.hurteng.stormplane.R;
 import com.hurteng.stormplane.object.RedBulletGoods;
 import com.hurteng.stormplane.object.GameObject;
 import com.hurteng.stormplane.object.LifeGoods;
